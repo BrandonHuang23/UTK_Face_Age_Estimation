@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+
+# Dataset (download from https://susanqq.github.io/UTKFace/)
+crop_part1/
+crop_part2/
+crop_part3/
+
+# Model weights (too large for GitHub)
+*.pth
+
+# Virtual environments
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
